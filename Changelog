@@ -1,3 +1,7 @@
+v0.2.29 (12/08/2026) :
+    - FIXME: Functions order inconsistency
+	- FIXME: Bad reinit of state between functions compilation
+
 v0.2.28 (05/05/2025) :
     - FIXME: Data was discarded by DASM when no code preceded it in the same bank
     - Added different outputs wrt verbosity level

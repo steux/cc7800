@@ -72,7 +72,9 @@ dependencies = [
 
 [[package]]
 name = "cc6502"
-version = "1.0.31"
+version = "1.0.34"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6ea2e00804a6d213c3082faf9bd4569d71727e1f66a8a3c4f5eb255367da3401"
 dependencies = [
  "clap",
  "env_logger",
@@ -85,7 +87,7 @@ dependencies = [
 
 [[package]]
 name = "cc7800"
-version = "0.2.28"
+version = "0.2.29"
 dependencies = [
  "cc6502",
  "clap",
@@ -228,9 +230,9 @@ checksum = "7943c866cc5cd64cbc25b2e01621d07fa8eb2a1a23160ee81ce38704e97b8ecf"
 
 [[package]]
 name = "itertools"
-version = "0.13.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "413ee7dfc52ee1a4949ceeb7dbc8a33f2d6c088194d9f922fb8318faf1f01186"
+checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
 dependencies = [
  "either",
 ]

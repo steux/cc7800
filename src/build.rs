@@ -22,7 +22,6 @@ use log::debug;
 use std::collections::{HashMap, HashSet};
 use std::io::Write;
 
-use cc6502::assemble::AssemblyCode;
 use cc6502::compile::*;
 use cc6502::error::Error;
 use cc6502::generate::*;
@@ -1448,14 +1447,7 @@ pub fn build_cartridge(
 
     for f in compiler_state.sorted_functions().iter() {
         if f.1.code.is_some() {
-            gstate.local_label_counter_for = 0;
-            gstate.local_label_counter_if = 0;
-
-            gstate
-                .functions_code
-                .insert(f.0.clone(), AssemblyCode::new());
-            gstate.current_function = Some(f.0.clone());
-            gstate.current_bank = f.1.bank;
+            gstate.start_function(f.0, f.1.bank);
             gstate.generate_statement(f.1.code.as_ref().unwrap())?;
             gstate.current_function = None;
 
